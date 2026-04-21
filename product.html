@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RFX Signature Hoodie | Richfix</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { gold: '#D4AF37', black: '#000000', dark: '#111111', gray: '#333333' }, fontFamily: { sans: ['Outfit', 'sans-serif'] } } } }
+    </script>
+</head>
+<body class="bg-black text-white antialiased pt-24">
+    <header id="navbar" class="fixed w-full top-0 z-50 bg-black/95 backdrop-blur-md border-b border-white/10 py-4"><div class="container mx-auto px-6 lg:px-12 flex justify-between items-center"><a href="index.html" class="text-3xl font-black tracking-tighter uppercase text-white group">Rich<span class="text-gold">fix</span></a><nav class="hidden md:flex items-center gap-8 font-medium text-sm tracking-wide uppercase"><a href="index.html" class="text-gray-300 hover:text-white">Home</a><a href="shop.html" class="text-gray-300 hover:text-white">Shop</a><a href="about.html" class="text-gray-300 hover:text-white">About</a><a href="contact.html" class="text-gray-300 hover:text-white">Contact</a></nav><div class="flex items-center gap-6"><button class="text-white hover:text-gold"><i data-lucide="search" class="w-5 h-5"></i></button><a href="cart.html" class="text-white hover:text-gold relative"><i data-lucide="shopping-bag" class="w-5 h-5"></i><span id="cart-count" class="absolute -top-2 -right-2 bg-gold text-black text-[10px] font-bold w-4 h-4 flex items-center justify-center rounded-full hidden">0</span></a><button id="mobile-menu-btn" class="md:hidden text-white flex flex-col gap-1.5"><span class="w-6 h-0.5 bg-white"></span><span class="w-6 h-0.5 bg-white"></span><span class="w-6 h-0.5 bg-white"></span></button></div></div></header>
+
+    <main class="container mx-auto px-6 lg:px-12 py-12">
+        <div class="text-sm text-gray-500 uppercase tracking-wider mb-8">
+            <a href="index.html" class="hover:text-gold">Home</a> / <a href="shop.html" class="hover:text-gold">Men</a> / <span class="text-white">RFX Signature Hoodie</span>
+        </div>
+
+        <div class="flex flex-col lg:flex-row gap-16">
+            <!-- Product Images -->
+            <div class="w-full lg:w-1/2 flex gap-4">
+                <!-- Thumbnails -->
+                <div class="w-20 hidden md:flex flex-col gap-4">
+                    <button class="border border-gold opacity-100"><img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_mens_product_1776749425258.png" class="w-full h-24 object-cover"></button>
+                    <button class="border border-transparent opacity-50 hover:opacity-100"><img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_mens_product_1776749425258.png" class="w-full h-24 object-cover filter grayscale"></button>
+                </div>
+                <!-- Main Image -->
+                <div class="flex-1 bg-dark img-zoom-container cursor-crosshair h-[600px]">
+                    <img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_mens_product_1776749425258.png" alt="RFX Signature Hoodie" class="w-full h-full object-cover">
+                </div>
+            </div>
+
+            <!-- Product Info -->
+            <div class="w-full lg:w-1/2 scroll-animate">
+                <h1 class="text-4xl md:text-5xl font-black uppercase tracking-tight mb-4">RFX Signature Hoodie</h1>
+                <p class="text-3xl font-medium text-gold mb-6">$120.00</p>
+                
+                <div class="flex items-center gap-2 mb-8">
+                    <div class="flex text-gold"><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i><i data-lucide="star" class="w-4 h-4 fill-current"></i></div>
+                    <span class="text-gray-400 text-sm underline cursor-pointer">(24 Reviews)</span>
+                </div>
+
+                <p class="text-gray-300 leading-relaxed mb-8">
+                    The RFX Signature Hoodie redefines everyday comfort with a premium heavyweight cotton blend. Featuring a minimalist design with subtle gold foil branding, it's the ultimate streetwear staple built for the bold.
+                </p>
+
+                <!-- Size Selector -->
+                <div class="mb-8">
+                    <div class="flex justify-between items-end mb-4">
+                        <span class="font-bold uppercase tracking-widest text-sm">Size</span>
+                        <a href="#" class="text-xs text-gray-500 underline uppercase tracking-widest hover:text-gold">Size Guide</a>
+                    </div>
+                    <div class="flex gap-4">
+                        <button class="w-14 h-14 border border-white/20 flex items-center justify-center font-bold uppercase hover:border-white transition-colors">S</button>
+                        <button class="w-14 h-14 border border-gold bg-gold text-black flex items-center justify-center font-bold uppercase">M</button>
+                        <button class="w-14 h-14 border border-white/20 flex items-center justify-center font-bold uppercase hover:border-white transition-colors">L</button>
+                        <button class="w-14 h-14 border border-white/20 flex items-center justify-center font-bold uppercase hover:border-white transition-colors">XL</button>
+                    </div>
+                </div>
+
+                <!-- Add to Cart -->
+                <div class="flex gap-4 mb-12">
+                    <div class="flex items-center border border-white/20 px-4">
+                        <button class="p-2 text-gray-400 hover:text-white"><i data-lucide="minus" class="w-4 h-4"></i></button>
+                        <span class="px-4 font-bold">1</span>
+                        <button class="p-2 text-gray-400 hover:text-white"><i data-lucide="plus" class="w-4 h-4"></i></button>
+                    </div>
+                    <button class="add-to-cart-btn flex-1 bg-white text-black py-4 font-black uppercase tracking-widest hover:bg-gold transition-colors hover:shadow-[0_0_20px_rgba(212,175,55,0.4)]">Add to Cart</button>
+                </div>
+
+                <!-- Product Details Accordion -->
+                <div class="border-t border-white/10">
+                    <div class="py-4 border-b border-white/10 flex justify-between items-center cursor-pointer group">
+                        <span class="font-bold uppercase tracking-widest group-hover:text-gold transition-colors">Details</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5"></i>
+                    </div>
+                    <div class="py-4 border-b border-white/10 flex justify-between items-center cursor-pointer group">
+                        <span class="font-bold uppercase tracking-widest group-hover:text-gold transition-colors">Shipping & Returns</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-black py-8 border-t border-white/10 text-center text-sm text-gray-500 uppercase tracking-widest mt-12"><p>&copy; 2026 Richfix. All rights reserved.</p></footer>
+    <script>lucide.createIcons();</script>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Richfix</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        black: '#000000',
+                        dark: '#111111',
+                        gray: '#333333'
+                    },
+                    fontFamily: { sans: ['Outfit', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-black text-white antialiased pt-24">
+    <!-- Header (Solid background for inner pages) -->
+    <header id="navbar" class="fixed w-full top-0 z-50 bg-black/95 backdrop-blur-md border-b border-white/10 py-4 shadow-lg shadow-gold/5">
+        <div class="container mx-auto px-6 lg:px-12 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-black tracking-tighter uppercase text-white group">Rich<span class="text-gold">fix</span></a>
+            <nav class="hidden md:flex items-center gap-8 font-medium text-sm tracking-wide uppercase">
+                <a href="index.html" class="text-gray-300 hover:text-white transition-colors">Home</a>
+                <a href="shop.html" class="text-gold">Shop</a>
+                <a href="about.html" class="text-gray-300 hover:text-white transition-colors">About</a>
+                <a href="contact.html" class="text-gray-300 hover:text-white transition-colors">Contact</a>
+            </nav>
+            <div class="flex items-center gap-6">
+                <button class="text-white hover:text-gold transition-colors"><i data-lucide="search" class="w-5 h-5"></i></button>
+                <a href="cart.html" class="text-white hover:text-gold transition-colors relative">
+                    <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                    <span id="cart-count" class="absolute -top-2 -right-2 bg-gold text-black text-[10px] font-bold w-4 h-4 flex items-center justify-center rounded-full hidden">0</span>
+                </a>
+                <button id="mobile-menu-btn" class="md:hidden text-white flex flex-col gap-1.5 z-50"><span class="w-6 h-0.5 bg-white"></span><span class="w-6 h-0.5 bg-white"></span><span class="w-6 h-0.5 bg-white"></span></button>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-black/95 backdrop-blur-xl py-8 px-6 flex flex-col gap-6 text-center border-b border-white/10">
+            <a href="index.html" class="text-2xl font-bold uppercase text-white hover:text-gold">Home</a>
+            <a href="shop.html" class="text-2xl font-bold uppercase text-gold">Shop</a>
+            <a href="about.html" class="text-2xl font-bold uppercase text-white hover:text-gold">About</a>
+            <a href="contact.html" class="text-2xl font-bold uppercase text-white hover:text-gold">Contact</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6 lg:px-12 py-12">
+        <!-- Page Header -->
+        <div class="mb-12 border-b border-white/10 pb-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
+            <div>
+                <h1 class="text-4xl md:text-5xl font-black uppercase tracking-tight mb-2">Shop All</h1>
+                <p class="text-gray-400">Discover the latest streetwear collection.</p>
+            </div>
+            <!-- Filters -->
+            <div class="flex gap-4 overflow-x-auto pb-2 md:pb-0 hide-scrollbar">
+                <select class="bg-dark border border-white/20 text-white px-4 py-2 uppercase text-sm font-bold focus:outline-none focus:border-gold">
+                    <option value="">Category</option>
+                    <option value="men">Men</option>
+                    <option value="women">Women</option>
+                    <option value="accessories">Accessories</option>
+                </select>
+                <select class="bg-dark border border-white/20 text-white px-4 py-2 uppercase text-sm font-bold focus:outline-none focus:border-gold">
+                    <option value="">Size</option>
+                    <option value="s">S</option>
+                    <option value="m">M</option>
+                    <option value="l">L</option>
+                    <option value="xl">XL</option>
+                </select>
+                <select class="bg-dark border border-white/20 text-white px-4 py-2 uppercase text-sm font-bold focus:outline-none focus:border-gold">
+                    <option value="">Sort By</option>
+                    <option value="featured">Featured</option>
+                    <option value="price-low">Price: Low to High</option>
+                    <option value="price-high">Price: High to Low</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- P1 -->
+            <div class="group scroll-animate">
+                <div class="relative bg-black h-[400px] overflow-hidden mb-4">
+                    <img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_mens_product_1776749425258.png" alt="Hoodie" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+                    <div class="absolute bottom-4 left-4 right-4 flex gap-2 translate-y-12 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+                        <button class="add-to-cart-btn flex-1 bg-white text-black py-3 font-bold uppercase text-xs hover:bg-gold transition-colors">Add to Cart</button>
+                        <a href="product.html" class="bg-black/80 backdrop-blur-sm text-white py-3 px-4 flex items-center justify-center hover:bg-white hover:text-black transition-colors"><i data-lucide="eye" class="w-4 h-4"></i></a>
+                    </div>
+                </div>
+                <h3 class="font-bold text-lg mb-1"><a href="product.html" class="hover:text-gold">RFX Signature Hoodie</a></h3>
+                <p class="font-medium text-gold">$120.00</p>
+            </div>
+            <!-- P2 -->
+            <div class="group scroll-animate delay-100">
+                <div class="relative bg-black h-[400px] overflow-hidden mb-4">
+                    <img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_womens_product_1776749455973.png" alt="Pants" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+                    <div class="absolute bottom-4 left-4 right-4 flex gap-2 translate-y-12 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+                        <button class="add-to-cart-btn flex-1 bg-white text-black py-3 font-bold uppercase text-xs hover:bg-gold transition-colors">Add to Cart</button>
+                        <a href="product.html" class="bg-black/80 backdrop-blur-sm text-white py-3 px-4 hover:bg-white hover:text-black transition-colors"><i data-lucide="eye" class="w-4 h-4"></i></a>
+                    </div>
+                </div>
+                <h3 class="font-bold text-lg mb-1"><a href="product.html" class="hover:text-gold">Oversized Parachute Pants</a></h3>
+                <p class="font-medium text-gold">$95.00</p>
+            </div>
+            <!-- P3 -->
+            <div class="group scroll-animate delay-200">
+                <div class="relative bg-black h-[400px] overflow-hidden mb-4">
+                    <img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_accessory_product_1776749477893.png" alt="Cap" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+                    <div class="absolute bottom-4 left-4 right-4 flex gap-2 translate-y-12 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+                        <button class="add-to-cart-btn flex-1 bg-white text-black py-3 font-bold uppercase text-xs hover:bg-gold transition-colors">Add to Cart</button>
+                        <a href="product.html" class="bg-black/80 backdrop-blur-sm text-white py-3 px-4 hover:bg-white hover:text-black transition-colors"><i data-lucide="eye" class="w-4 h-4"></i></a>
+                    </div>
+                </div>
+                <h3 class="font-bold text-lg mb-1"><a href="product.html" class="hover:text-gold">Gold Accent Cap</a></h3>
+                <p class="font-medium text-gold">$45.00</p>
+            </div>
+            <!-- P4 -->
+            <div class="group scroll-animate delay-300">
+                <div class="relative bg-black h-[400px] overflow-hidden mb-4">
+                    <img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_hero_banner_1776749408239.png" alt="Jacket" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+                    <div class="absolute bottom-4 left-4 right-4 flex gap-2 translate-y-12 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+                        <button class="add-to-cart-btn flex-1 bg-white text-black py-3 font-bold uppercase text-xs hover:bg-gold transition-colors">Add to Cart</button>
+                        <a href="product.html" class="bg-black/80 backdrop-blur-sm text-white py-3 px-4 hover:bg-white hover:text-black transition-colors"><i data-lucide="eye" class="w-4 h-4"></i></a>
+                    </div>
+                </div>
+                <h3 class="font-bold text-lg mb-1"><a href="product.html" class="hover:text-gold">Premium Puffer Jacket</a></h3>
+                <p class="font-medium text-gold">$220.00</p>
+            </div>
+        </div>
+
+        <!-- Pagination -->
+        <div class="mt-16 flex justify-center gap-2">
+            <button class="w-10 h-10 border border-white/20 flex items-center justify-center hover:border-gold hover:text-gold transition-colors"><i data-lucide="chevron-left" class="w-4 h-4"></i></button>
+            <button class="w-10 h-10 bg-white text-black font-bold">1</button>
+            <button class="w-10 h-10 border border-white/20 flex items-center justify-center hover:border-gold hover:text-gold transition-colors">2</button>
+            <button class="w-10 h-10 border border-white/20 flex items-center justify-center hover:border-gold hover:text-gold transition-colors"><i data-lucide="chevron-right" class="w-4 h-4"></i></button>
+        </div>
+    </main>
+
+    <!-- Simple Footer -->
+    <footer class="bg-black py-8 border-t border-white/10 text-center text-sm text-gray-500 uppercase tracking-widest mt-12">
+        <p>&copy; 2026 Richfix. All rights reserved.</p>
+    </footer>
+
+    <script>lucide.createIcons();</script>
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Richfix | Modern Streetwear Brand</title>
+    <meta name="description" content="Richfix is a premium fashion brand focused on confidence, quality, and modern streetwear style. Wear Confidence. Wear Richfix.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: '#D4AF37',
+                        black: '#000000',
+                        dark: '#111111',
+                        gray: '#333333',
+                        lightgray: '#aaaaaa'
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-black text-white antialiased">
+    
+    <!-- Navigation -->
+    <header id="navbar" class="fixed w-full top-0 z-50 transition-all duration-300 bg-transparent py-6 border-b border-white/5">
+        <div class="container mx-auto px-6 lg:px-12 flex justify-between items-center">
+            <a href="index.html" class="text-3xl font-black tracking-tighter uppercase text-white group">
+                Rich<span class="text-gold transition-colors duration-300">fix</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 font-medium text-sm tracking-wide uppercase">
+                <a href="index.html" class="text-gold">Home</a>
+                <a href="shop.html" class="text-gray-300 hover:text-white transition-colors">Shop</a>
+                <a href="about.html" class="text-gray-300 hover:text-white transition-colors">About</a>
+                <a href="contact.html" class="text-gray-300 hover:text-white transition-colors">Contact</a>
+            </nav>
+
+            <div class="flex items-center gap-6">
+                <button class="text-white hover:text-gold transition-colors"><i data-lucide="search" class="w-5 h-5"></i></button>
+                <a href="cart.html" class="text-white hover:text-gold transition-colors relative">
+                    <i data-lucide="shopping-bag" class="w-5 h-5"></i>
+                    <span id="cart-count" class="absolute -top-2 -right-2 bg-gold text-black text-[10px] font-bold w-4 h-4 flex items-center justify-center rounded-full hidden transition-transform">0</span>
+                </a>
+                <button id="mobile-menu-btn" class="md:hidden text-white flex flex-col gap-1.5 z-50 relative">
+                    <span class="w-6 h-0.5 bg-white transition-transform origin-center"></span>
+                    <span class="w-6 h-0.5 bg-white transition-opacity"></span>
+                    <span class="w-6 h-0.5 bg-white transition-transform origin-center"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-black/95 backdrop-blur-xl border-b border-white/10 py-8 px-6 flex flex-col gap-6 text-center shadow-2xl">
+            <a href="index.html" class="text-2xl font-bold uppercase text-gold">Home</a>
+            <a href="shop.html" class="text-2xl font-bold uppercase text-white hover:text-gold transition-colors">Shop</a>
+            <a href="about.html" class="text-2xl font-bold uppercase text-white hover:text-gold transition-colors">About</a>
+            <a href="contact.html" class="text-2xl font-bold uppercase text-white hover:text-gold transition-colors">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Temporary Placeholder Background - will replace with generated image -->
+        <div class="absolute inset-0 z-0 bg-dark">
+            <img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_hero_banner_1776749408239.png" alt="Richfix Hero" class="w-full h-full object-cover opacity-60">
+            <div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/30 to-black"></div>
+        </div>
+        
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto mt-20 scroll-animate">
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-black uppercase tracking-tighter mb-6 leading-tight">
+                Wear <span class="text-transparent bg-clip-text bg-gradient-to-r from-gold to-yellow-200">Confidence.</span><br>
+                Wear Richfix.
+            </h1>
+            <p class="text-lg md:text-xl text-gray-300 mb-10 max-w-2xl mx-auto font-light">
+                Bold identity. Ambition. Effortless fashion. Define your style with our premium modern streetwear collection.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="shop.html" class="bg-white text-black px-10 py-4 font-bold uppercase tracking-widest hover:bg-gold hover:text-black transition-all duration-300 hover:shadow-[0_0_20px_rgba(212,175,55,0.4)]">Shop Now</a>
+                <a href="about.html" class="border border-white/30 text-white px-10 py-4 font-bold uppercase tracking-widest hover:bg-white/10 transition-colors duration-300">Our Story</a>
+            </div>
+        </div>
+        
+        <!-- Scroll indicator -->
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 animate-bounce opacity-70">
+            <span class="text-xs tracking-widest uppercase text-gold">Scroll</span>
+            <i data-lucide="chevron-down" class="w-4 h-4"></i>
+        </div>
+    </section>
+
+    <!-- Featured Categories -->
+    <section class="py-24 bg-black relative">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="flex justify-between items-end mb-16 scroll-animate">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-black uppercase tracking-tight">The Collections</h2>
+                    <div class="h-1 w-20 bg-gold mt-4"></div>
+                </div>
+                <a href="shop.html" class="hidden md:flex items-center gap-2 text-gold hover:text-white transition-colors uppercase font-bold tracking-wider text-sm">View All <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Category 1 -->
+                <a href="shop.html?category=men" class="group relative h-[600px] overflow-hidden scroll-animate bg-dark">
+                    <img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_mens_product_1776749425258.png" alt="Men's Streetwear" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+                    <div class="absolute bottom-8 left-8 right-8">
+                        <h3 class="text-3xl font-black uppercase tracking-tight mb-2">Men</h3>
+                        <p class="text-gray-300 text-sm mb-4 opacity-0 transform translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">Explore the latest drops.</p>
+                        <span class="inline-block border-b border-gold text-gold pb-1 font-bold tracking-widest uppercase text-xs">Discover</span>
+                    </div>
+                </a>
+
+                <!-- Category 2 -->
+                <a href="shop.html?category=women" class="group relative h-[600px] overflow-hidden scroll-animate delay-100 bg-dark">
+                    <img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_womens_product_1776749455973.png" alt="Women's Streetwear" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+                    <div class="absolute bottom-8 left-8 right-8">
+                        <h3 class="text-3xl font-black uppercase tracking-tight mb-2">Women</h3>
+                        <p class="text-gray-300 text-sm mb-4 opacity-0 transform translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">Bold feminine fits.</p>
+                        <span class="inline-block border-b border-gold text-gold pb-1 font-bold tracking-widest uppercase text-xs">Discover</span>
+                    </div>
+                </a>
+
+                <!-- Category 3 -->
+                <a href="shop.html?category=accessories" class="group relative h-[600px] overflow-hidden scroll-animate delay-200 bg-dark">
+                    <img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_accessory_product_1776749477893.png" alt="Streetwear Accessories" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 opacity-80 group-hover:opacity-100">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent"></div>
+                    <div class="absolute bottom-8 left-8 right-8">
+                        <h3 class="text-3xl font-black uppercase tracking-tight mb-2">Accessories</h3>
+                        <p class="text-gray-300 text-sm mb-4 opacity-0 transform translate-y-4 transition-all duration-300 group-hover:opacity-100 group-hover:translate-y-0">Complete the look.</p>
+                        <span class="inline-block border-b border-gold text-gold pb-1 font-bold tracking-widest uppercase text-xs">Discover</span>
+                    </div>
+                </a>
+            </div>
+            
+            <div class="mt-12 text-center md:hidden">
+                <a href="shop.html" class="inline-flex items-center gap-2 text-gold hover:text-white transition-colors uppercase font-bold tracking-wider text-sm border border-gold px-8 py-3">View All Collections</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers Section -->
+    <section class="py-24 bg-dark">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="text-center mb-16 scroll-animate">
+                <h2 class="text-3xl md:text-4xl font-black uppercase tracking-tight">Best Sellers</h2>
+                <div class="h-1 w-20 bg-gold mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
+                <!-- Product 1 -->
+                <div class="group scroll-animate">
+                    <div class="relative bg-black h-96 overflow-hidden mb-4">
+                        <img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_mens_product_1776749425258.png" alt="Richfix Essential Hoodie" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+                        <div class="absolute top-4 left-4 bg-white text-black text-xs font-bold px-3 py-1 uppercase tracking-wider">New</div>
+                        <!-- Quick actions -->
+                        <div class="absolute bottom-4 left-4 right-4 flex gap-2 translate-y-12 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+                            <button class="add-to-cart-btn flex-1 bg-white text-black py-3 font-bold uppercase text-xs hover:bg-gold transition-colors">Add to Cart</button>
+                            <a href="product.html" class="bg-black/80 backdrop-blur-sm text-white py-3 px-4 flex items-center justify-center hover:bg-white hover:text-black transition-colors"><i data-lucide="eye" class="w-4 h-4"></i></a>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1"><a href="product.html" class="hover:text-gold transition-colors">RFX Signature Hoodie</a></h3>
+                        <p class="text-gray-400 text-sm mb-2">Men's Streetwear</p>
+                        <p class="font-medium text-gold">$120.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="group scroll-animate delay-100">
+                    <div class="relative bg-black h-96 overflow-hidden mb-4">
+                        <img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_womens_product_1776749455973.png" alt="Richfix Cargo Pants" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+                        <!-- Quick actions -->
+                        <div class="absolute bottom-4 left-4 right-4 flex gap-2 translate-y-12 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+                            <button class="add-to-cart-btn flex-1 bg-white text-black py-3 font-bold uppercase text-xs hover:bg-gold transition-colors">Add to Cart</button>
+                            <a href="product.html" class="bg-black/80 backdrop-blur-sm text-white py-3 px-4 flex items-center justify-center hover:bg-white hover:text-black transition-colors"><i data-lucide="eye" class="w-4 h-4"></i></a>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1"><a href="product.html" class="hover:text-gold transition-colors">Oversized Parachute Pants</a></h3>
+                        <p class="text-gray-400 text-sm mb-2">Women's Streetwear</p>
+                        <p class="font-medium text-gold">$95.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="group scroll-animate delay-200">
+                    <div class="relative bg-black h-96 overflow-hidden mb-4">
+                        <img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_accessory_product_1776749477893.png" alt="Richfix Cap" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105 opacity-90 group-hover:opacity-100">
+                        <div class="absolute top-4 left-4 bg-gold text-black text-xs font-bold px-3 py-1 uppercase tracking-wider">Bestseller</div>
+                        <!-- Quick actions -->
+                        <div class="absolute bottom-4 left-4 right-4 flex gap-2 translate-y-12 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+                            <button class="add-to-cart-btn flex-1 bg-white text-black py-3 font-bold uppercase text-xs hover:bg-gold transition-colors">Add to Cart</button>
+                            <a href="product.html" class="bg-black/80 backdrop-blur-sm text-white py-3 px-4 flex items-center justify-center hover:bg-white hover:text-black transition-colors"><i data-lucide="eye" class="w-4 h-4"></i></a>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1"><a href="product.html" class="hover:text-gold transition-colors">Gold Accent Cap</a></h3>
+                        <p class="text-gray-400 text-sm mb-2">Accessories</p>
+                        <p class="font-medium text-gold">$45.00</p>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="group scroll-animate delay-300">
+                    <div class="relative bg-black h-96 overflow-hidden mb-4">
+                        <div class="absolute inset-0 bg-gray flex items-center justify-center">
+                            <span class="text-gray-500 uppercase tracking-widest font-bold">Coming Soon</span>
+                        </div>
+                        <img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_hero_banner_1776749408239.png" alt="Richfix Jacket" class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105 opacity-50 group-hover:opacity-70">
+                        <!-- Quick actions -->
+                        <div class="absolute bottom-4 left-4 right-4 flex gap-2 translate-y-12 opacity-0 transition-all duration-300 group-hover:translate-y-0 group-hover:opacity-100">
+                            <a href="product.html" class="w-full bg-white text-black py-3 font-bold uppercase text-xs hover:bg-gold transition-colors text-center">View Details</a>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-lg mb-1"><a href="product.html" class="hover:text-gold transition-colors">Premium Puffer Jacket</a></h3>
+                        <p class="text-gray-400 text-sm mb-2">Men's Outerwear</p>
+                        <p class="font-medium text-gold">$220.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Story Preview -->
+    <section class="py-24 bg-black border-y border-white/5 relative overflow-hidden">
+        <!-- Abstract background elements -->
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-gold/5 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-white/5 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="container mx-auto px-6 lg:px-12 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="w-full lg:w-1/2 scroll-animate">
+                    <h2 class="text-gold text-sm font-bold tracking-[0.3em] uppercase mb-4">Our Identity</h2>
+                    <h3 class="text-4xl md:text-5xl font-black uppercase tracking-tight mb-8 leading-tight">Beyond Clothing.<br>A Statement of <span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-500">Power</span>.</h3>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        Richfix was born from the streets, built for those who refuse to blend in. We believe that what you wear is a reflection of your ambition. Our pieces are meticulously crafted to provide not just comfort, but an armor of confidence.
+                    </p>
+                    <p class="text-gray-400 mb-10 leading-relaxed">
+                        Every stitch, every silhouette, every detail is designed with intention. We merge minimalist aesthetics with bold streetwear silhouettes to create a look that is unmistakably premium.
+                    </p>
+                    <a href="about.html" class="inline-block border border-white px-8 py-3 font-bold uppercase tracking-widest hover:bg-white hover:text-black transition-colors duration-300">Read Our Story</a>
+                </div>
+                <div class="w-full lg:w-1/2 relative scroll-animate">
+                    <div class="absolute inset-0 bg-gold/10 transform translate-x-4 translate-y-4"></div>
+                    <img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_hero_banner_1776749408239.png" alt="Richfix Brand Story" class="relative z-10 w-full h-[500px] object-cover grayscale hover:grayscale-0 transition-all duration-700">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="py-24 bg-dark">
+        <div class="container mx-auto px-6 lg:px-12 text-center max-w-3xl scroll-animate">
+            <i data-lucide="mail" class="w-10 h-10 mx-auto mb-6 text-gold"></i>
+            <h2 class="text-3xl md:text-4xl font-black uppercase tracking-tight mb-4">Join The Club</h2>
+            <p class="text-gray-400 mb-8">Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>
+            
+            <form class="flex flex-col sm:flex-row gap-4 max-w-xl mx-auto">
+                <input type="email" placeholder="Enter your email" class="flex-1 bg-black border border-white/20 px-6 py-4 text-white focus:outline-none focus:border-gold transition-colors" required>
+                <button type="submit" class="bg-white text-black px-8 py-4 font-bold uppercase tracking-widest hover:bg-gold transition-colors">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black pt-20 pb-10 border-t border-white/10">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+                <!-- Brand -->
+                <div class="col-span-1 md:col-span-2 lg:col-span-1">
+                    <a href="index.html" class="text-3xl font-black tracking-tighter uppercase text-white mb-6 inline-block">
+                        Rich<span class="text-gold">fix</span>
+                    </a>
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Wear Confidence. Wear Richfix. Modern premium streetwear designed for the bold and ambitious.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-gold hover:text-black transition-colors"><i data-lucide="instagram" class="w-5 h-5"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-gold hover:text-black transition-colors"><i data-lucide="twitter" class="w-5 h-5"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-white hover:bg-gold hover:text-black transition-colors"><i data-lucide="facebook" class="w-5 h-5"></i></a>
+                    </div>
+                </div>
+
+                <!-- Shop Links -->
+                <div>
+                    <h4 class="text-white font-bold uppercase tracking-widest mb-6 text-sm">Shop</h4>
+                    <ul class="flex flex-col gap-3 text-gray-400 text-sm">
+                        <li><a href="shop.html?category=men" class="hover:text-gold transition-colors">Men's Collection</a></li>
+                        <li><a href="shop.html?category=women" class="hover:text-gold transition-colors">Women's Collection</a></li>
+                        <li><a href="shop.html?category=accessories" class="hover:text-gold transition-colors">Accessories</a></li>
+                        <li><a href="shop.html?new" class="hover:text-gold transition-colors">New Arrivals</a></li>
+                    </ul>
+                </div>
+
+                <!-- Info Links -->
+                <div>
+                    <h4 class="text-white font-bold uppercase tracking-widest mb-6 text-sm">Information</h4>
+                    <ul class="flex flex-col gap-3 text-gray-400 text-sm">
+                        <li><a href="about.html" class="hover:text-gold transition-colors">About Us</a></li>
+                        <li><a href="contact.html" class="hover:text-gold transition-colors">Contact</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Shipping & Returns</a></li>
+                        <li><a href="#" class="hover:text-gold transition-colors">Privacy Policy</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h4 class="text-white font-bold uppercase tracking-widest mb-6 text-sm">Contact Us</h4>
+                    <ul class="flex flex-col gap-3 text-gray-400 text-sm">
+                        <li class="flex items-start gap-3"><i data-lucide="map-pin" class="w-4 h-4 mt-0.5 text-gold"></i> 123 Fashion Ave, NY 10001</li>
+                        <li class="flex items-center gap-3"><i data-lucide="phone" class="w-4 h-4 text-gold"></i> +1 (555) 123-4567</li>
+                        <li class="flex items-center gap-3"><i data-lucide="mail" class="w-4 h-4 text-gold"></i> hello@richfix.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="flex flex-col md:flex-row justify-between items-center gap-4 pt-8 border-t border-white/10 text-xs text-gray-500 uppercase tracking-widest">
+                <p>&copy; 2026 Richfix. All rights reserved.</p>
+                <div class="flex gap-4">
+                    <i data-lucide="credit-card" class="w-6 h-6"></i>
+                    <!-- Add more payment icons here -->
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+    <script src="main.js"></script>
+</body>
+</html>

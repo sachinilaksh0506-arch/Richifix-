@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | Richfix</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { gold: '#D4AF37', black: '#000000', dark: '#111111', gray: '#333333' }, fontFamily: { sans: ['Outfit', 'sans-serif'] } } } }</script>
+</head>
+<body class="bg-black text-white antialiased pt-24">
+    <header id="navbar" class="fixed w-full top-0 z-50 bg-black/95 backdrop-blur-md border-b border-white/10 py-4"><div class="container mx-auto px-6 lg:px-12 flex justify-between items-center"><a href="index.html" class="text-3xl font-black tracking-tighter uppercase text-white group">Rich<span class="text-gold">fix</span></a><nav class="hidden md:flex items-center gap-8 font-medium text-sm tracking-wide uppercase"><a href="index.html" class="text-gray-300 hover:text-white">Home</a><a href="shop.html" class="text-gray-300 hover:text-white">Shop</a><a href="about.html" class="text-gold">About</a><a href="contact.html" class="text-gray-300 hover:text-white">Contact</a></nav><div class="flex items-center gap-6"><button id="mobile-menu-btn" class="md:hidden text-white flex flex-col gap-1.5"><span class="w-6 h-0.5 bg-white"></span><span class="w-6 h-0.5 bg-white"></span><span class="w-6 h-0.5 bg-white"></span></button></div></div></header>
+
+    <!-- About Hero -->
+    <section class="relative h-[60vh] flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="../../.gemini/antigravity/brain/d9209cc7-6268-4a11-8af7-bb27f7b6ef99/richfix_hero_banner_1776749408239.png" alt="Richfix About" class="w-full h-full object-cover opacity-40">
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent"></div>
+        </div>
+        <div class="relative z-10 text-center px-4 max-w-4xl mx-auto scroll-animate">
+            <h1 class="text-5xl md:text-7xl font-black uppercase tracking-tight mb-4">Our Story</h1>
+            <p class="text-xl text-gold font-medium tracking-widest uppercase">Empower Confidence Through Fashion</p>
+        </div>
+    </section>
+
+    <main class="container mx-auto px-6 lg:px-12 py-24">
+        <div class="max-w-4xl mx-auto">
+            <!-- Mission & Vision -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 mb-24">
+                <div class="scroll-animate">
+                    <h2 class="text-3xl font-black uppercase tracking-tight mb-6 flex items-center gap-4"><i data-lucide="target" class="text-gold w-8 h-8"></i> The Mission</h2>
+                    <p class="text-gray-400 leading-relaxed text-lg">
+                        To empower individuals with unwavering confidence through premium, modern streetwear. We don't just design clothes; we design armor for the ambitious. When you wear Richfix, you wear a statement of intent.
+                    </p>
+                </div>
+                <div class="scroll-animate delay-100">
+                    <h2 class="text-3xl font-black uppercase tracking-tight mb-6 flex items-center gap-4"><i data-lucide="globe" class="text-gold w-8 h-8"></i> The Vision</h2>
+                    <p class="text-gray-400 leading-relaxed text-lg">
+                        To become a globally recognized icon in streetwear luxury. A brand that defines the intersection of high fashion, underground culture, and supreme quality, inspiring a worldwide community of trendsetters.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Story Text -->
+            <div class="prose prose-invert prose-lg max-w-none text-gray-300 scroll-animate">
+                <p>Founded in the heart of the urban jungle, Richfix started as a rebellious idea: that streetwear shouldn't just be casual, it should be powerful. It should command respect.</p>
+                <p>We grew tired of the compromise between comfort and high-end aesthetic. Why couldn't an everyday hoodie feel luxurious? Why couldn't a simple silhouette turn heads? The answer was a lack of obsessive attention to detail. That's where we stepped in.</p>
+                <div class="my-12 border-l-4 border-gold pl-6 py-2">
+                    <p class="text-2xl font-medium text-white italic">"Fashion is temporary, but confidence is permanent. We design for the latter."</p>
+                </div>
+                <p>Today, Richfix is more than a label. It's a movement of individuals who dare to stand out, who demand quality, and who wear their ambition on their sleeves. Join the movement.</p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-black py-8 border-t border-white/10 text-center text-sm text-gray-500 uppercase tracking-widest"><p>&copy; 2026 Richfix. All rights reserved.</p></footer>
+    <script>lucide.createIcons();</script>
+    <script src="main.js"></script>
+</body>
+</html>
